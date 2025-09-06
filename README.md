@@ -2,6 +2,16 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
+### 1) Set environment variables
+
+Create a `.env.local` file based on `.env.example` and set your API key:
+
+```
+OPENAI_API_KEY=sk-...
+```
+
+### 2) Install & run
+
 First, run the development server:
 
 ```bash
@@ -15,6 +25,7 @@ bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Visit `/chat` for the AI chat demo (Vercel AI SDK + shadcn/ui).
 
 You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
 
